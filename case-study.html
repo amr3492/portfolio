@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case study: Marketly | Amr Abdelbaki</title><meta name="description" content="Case study of the Marketly demo store.">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html"><span class="mark">AA</span> Amr Abdelbaki</a>
+<button class="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button><nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="case-study.html" aria-current="page">Case study</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav></header>
+<main id="main"><h1>Case study: Marketly</h1><p class="lead">A demo online store built end to end.</p>
+<h2>Goal</h2><p>Practise a realistic shopping flow: browse, search, cart, checkout, order tracking, and an admin side.</p>
+<h2>What it does</h2><ul><li>Home, Products, Product, Cart, Checkout, Orders, Account, Admin and Login pages</li><li>Header search with autocomplete, cart drawer, wishlist and reviews</li><li>Promo codes, delivery slots, free delivery over $50</li><li>Admin: product management, order status and stats</li></ul>
+<h2>Decisions</h2><ul><li><b>Server-side prices.</b> The server recalculates prices and stock at checkout, so the browser cannot change a total.</li><li><b>Mock payment.</b> Only a card-number format check; no card data is stored and no real payment happens.</li><li><b>SQLite.</b> Simple to run anywhere; on the free host the data resets on restart, so it only holds demo data.</li></ul>
+<h2>Stack</h2><p>React, Vite, React Router, Express, SQLite, JWT, bcrypt, 7 backend tests.</p>
+<p><a class="btn" href="https://marketly-shop.onrender.com">Live demo</a> <a class="btn ghost" href="https://github.com/amr3492/marketly-shop">Source</a></p></main>
+<footer><p>&copy; 2026 Amr Abdelbaki. <a href="https://github.com/amr3492">GitHub</a> &middot; <a href="https://www.linkedin.com/in/amrabdelbaki/">LinkedIn</a></p></footer>
+<script src="main.js"></script></body></html>
